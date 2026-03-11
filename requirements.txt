@@ -1,0 +1,24 @@
+# Multimodal Visual QA System
+# Python 3.10+ recommended
+
+# Core ML
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.45.0
+accelerate>=0.25.0
+sentence-transformers>=2.2.0
+
+# Vision & images
+Pillow>=10.0.0
+
+# UI
+gradio>=4.0.0
+
+# Optional: image retrieval extension
+faiss-cpu>=1.7.4
+# faiss-gpu>=1.7.4  # Uncomment if you have CUDA and want faster retrieval
+# bitsandbytes>=0.41.0  # For VQA_LOAD_IN_4BIT=1 (low VRAM)
+
+# Utilities
+python-dotenv>=1.0.0
+numpy>=1.24.0
